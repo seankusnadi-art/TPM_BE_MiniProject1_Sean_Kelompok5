@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Watchlist</title>
+</head>
+<body>
+  <h1>PT Kreativa Inovasi - My Anime Watchlist</h1>
+
+  <form id="anime-form">
+    <div>
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title">
+    </div>
+
+    <div>
+      <label for="episodes">Episodes</label>
+      <input type="number" id="episodes" name="episodes">
+    </div>
+
+    <div>
+      <label for="genre">Genre</label>
+      <select id="genre" name="genre">
+        <option value="">-- Choose a genre --</option>
+        <option value="Action">Action</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Romance">Romance</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Slice of Life">Slice of Life</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="status">Status</label>
+      <select id="status" name="status">
+        <option value="Plan to watch">Plan to watch</option>
+        <option value="Watching">Watching</option>
+        <option value="Completed">Completed</option>
+      </select>
+    </div>
+
+    <button type="submit">Add Anime</button>
+
+    <h2>Watchlist</h2>
+    <ul id="anime-list"></ul>
+  </form>
+</body>
+</html>
